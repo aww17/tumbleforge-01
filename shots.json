@@ -1,0 +1,6 @@
+[
+  { "name": "1-forge.jpg", "query": "?shot=1&seed=3" },
+  { "name": "2-wrecking-ball.jpg", "query": "?shot=2&seed=3" },
+  { "name": "3-airborne.jpg", "query": "?shot=3&seed=3" },
+  { "name": "4-sky-reached.jpg", "query": "?shot=4&seed=3" }
+]
